@@ -122,7 +122,7 @@ function renderGui(ui) {
 
 function renderSidebar(ui, H) {
     var x = px + PAD, y = py + PAD, w = SIDEBAR - PAD * 2;
-    render.text("sadnes", x + 5, y + 5, Color.text(), 8);
+    render.text("daamky", x + 5, y + 5, Color.text(), 8);
     render.text("scripted gui", x + 5, y + 15, Color.alpha(Color.textSecondary(), 0.7), 5);
     y += 28;
     catRows = [];

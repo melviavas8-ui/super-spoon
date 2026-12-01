@@ -108,7 +108,7 @@ public final class FullscreenPass {
                     renderPass.setPipeline(RenderSystem.getCompiledPipeline(renderPipeline));
                     renderPass.setUniform("Sampler0", gpuTextureView, gpuSampler);
                     renderPass.setUniform("Sampler1", gpuTextureView2, gpuSampler2);
-                    renderPass.setUniform("DaamkyMotionBlur", gpuBufferSlice);
+                    renderPass.setUniform("SadnesMotionBlur", gpuBufferSlice);
                     renderPass.setVertexBuffer(0, gpuBuffer.slice());
                     renderPass.setIndexBuffer(gpuBuffer2, shapeIndexBuffer.type());
                     renderPass.drawIndexed(builtBuffer.drawState().indexCount(), 1, 0, 0, 0);
@@ -149,7 +149,7 @@ public final class FullscreenPass {
                         .createRenderPass(() -> "daamky ambience pass", framebuffer.getColorTextureView(), Optional.empty())) {
                     renderPass.setPipeline(RenderSystem.getCompiledPipeline(renderPipeline));
                     renderPass.setUniform("Sampler0", gpuTextureView, gpuSampler);
-                    renderPass.setUniform("DaamkyAmbiencePost", gpuBufferSlice);
+                    renderPass.setUniform("SadnesAmbiencePost", gpuBufferSlice);
                     renderPass.setVertexBuffer(0, gpuBuffer.slice());
                     renderPass.setIndexBuffer(gpuBuffer2, shapeIndexBuffer.type());
                     renderPass.drawIndexed(builtBuffer.drawState().indexCount(), 1, 0, 0, 0);
@@ -201,7 +201,7 @@ public final class FullscreenPass {
                     renderPass.setUniform("Sampler0", gpuTextureView, gpuSampler);
                     renderPass.setUniform("Sampler1", gpuTextureView2, gpuSampler2);
                     renderPass.setUniform("Sampler2", gpuTextureView3, gpuSampler2);
-                    renderPass.setUniform("DaamkyAmbiencePost", gpuBufferSlice);
+                    renderPass.setUniform("SadnesAmbiencePost", gpuBufferSlice);
                     renderPass.setVertexBuffer(0, gpuBuffer.slice());
                     renderPass.setIndexBuffer(gpuBuffer2, shapeIndexBuffer.type());
                     renderPass.drawIndexed(builtBuffer.drawState().indexCount(), 1, 0, 0, 0);
@@ -253,7 +253,7 @@ public final class FullscreenPass {
                     renderPass.setUniform("Sampler0", gpuTextureView, gpuSampler);
                     renderPass.setUniform("Sampler1", gpuTextureView2, gpuSampler2);
                     renderPass.setUniform("Sampler2", gpuTextureView3, gpuSampler2);
-                    renderPass.setUniform("DaamkyAmbiencePost", gpuBufferSlice);
+                    renderPass.setUniform("SadnesAmbiencePost", gpuBufferSlice);
                     renderPass.setVertexBuffer(0, gpuBuffer.slice());
                     renderPass.setIndexBuffer(gpuBuffer2, shapeIndexBuffer.type());
                     renderPass.drawIndexed(builtBuffer.drawState().indexCount(), 1, 0, 0, 0);
@@ -297,7 +297,7 @@ public final class FullscreenPass {
                     renderPass.setPipeline(RenderSystem.getCompiledPipeline(renderPipeline));
                     renderPass.setUniform("Sampler0", gpuTextureView, gpuSampler);
                     renderPass.setUniform("Sampler1", gpuTextureView2, gpuSampler2);
-                    renderPass.setUniform("DaamkyAmbiencePost", gpuBufferSlice);
+                    renderPass.setUniform("SadnesAmbiencePost", gpuBufferSlice);
                     renderPass.setVertexBuffer(0, gpuBuffer.slice());
                     renderPass.setIndexBuffer(gpuBuffer2, shapeIndexBuffer.type());
                     renderPass.drawIndexed(builtBuffer.drawState().indexCount(), 1, 0, 0, 0);
@@ -491,7 +491,7 @@ public final class FullscreenPass {
                     renderPass.setUniform("Sampler0", gpuTextureView2, gpuSampler);
                     renderPass.setUniform("Sampler1", gpuTextureView3, gpuSampler);
                     if (gpuBufferSlice != null) {
-                        renderPass.setUniform("DaamkyFlame", gpuBufferSlice);
+                        renderPass.setUniform("SadnesFlame", gpuBufferSlice);
                     }
 
                     renderPass.setVertexBuffer(0, gpuBuffer.slice());
@@ -548,7 +548,7 @@ public final class FullscreenPass {
                         renderPass.setUniform("Sampler0", gpuTextureView2, gpuSampler);
                         renderPass.setUniform("Sampler1", gpuTextureView3, gpuSampler);
                         renderPass.setUniform("Sampler2", gpuTextureView4, gpuSampler);
-                        renderPass.setUniform("DaamkyScriptFx", gpuBufferSlice);
+                        renderPass.setUniform("SadnesScriptFx", gpuBufferSlice);
                         renderPass.setVertexBuffer(0, gpuBuffer.slice());
                         renderPass.setIndexBuffer(gpuBuffer2, shapeIndexBuffer.type());
                         renderPass.drawIndexed(builtBuffer.drawState().indexCount(), 1, 0, 0, 0);
@@ -615,7 +615,7 @@ public final class FullscreenPass {
                         renderPass.setPipeline(RenderSystem.getCompiledPipeline(renderPipeline));
                         renderPass.setUniform("Sampler0", gpuTextureView2, gpuSampler);
                         renderPass.setUniform("Sampler1", gpuTextureView3, gpuSampler);
-                        renderPass.setUniform("DaamkyFlame", gpuBufferSlice);
+                        renderPass.setUniform("SadnesFlame", gpuBufferSlice);
                         renderPass.setVertexBuffer(0, gpuBuffer.slice());
                         renderPass.setIndexBuffer(gpuBuffer2, shapeIndexBuffer.type());
                         renderPass.drawIndexed(builtBuffer.drawState().indexCount(), 1, 0, 0, 0);
@@ -693,7 +693,7 @@ public final class FullscreenPass {
                             renderPass.setPipeline(RenderSystem.getCompiledPipeline(renderPipeline));
                             renderPass.setUniform("Sampler0", gpuTextureView2, gpuSampler);
                             renderPass.setUniform("Sampler1", gpuTextureView3, gpuSampler);
-                            renderPass.setUniform("DaamkyFlame", gpuBufferSlice);
+                            renderPass.setUniform("SadnesFlame", gpuBufferSlice);
                             renderPass.setVertexBuffer(0, gpuBuffer.slice());
                             renderPass.setIndexBuffer(gpuBuffer2, shapeIndexBuffer.type());
                             renderPass.drawIndexed(builtBuffer.drawState().indexCount(), 1, 0, 0, 0);
@@ -812,7 +812,7 @@ public final class FullscreenPass {
                     renderPass.setPipeline(RenderSystem.getCompiledPipeline(renderPipeline));
                     renderPass.setUniform("Sampler0", gpuTextureView, gpuSampler);
                     renderPass.setUniform("Sampler1", gpuTextureView2, gpuSampler);
-                    renderPass.setUniform("DaamkyFlame", gpuBufferSlice);
+                    renderPass.setUniform("SadnesFlame", gpuBufferSlice);
                     renderPass.setVertexBuffer(0, gpuBuffer.slice());
                     renderPass.setIndexBuffer(gpuBuffer2, shapeIndexBuffer.type());
                     renderPass.drawIndexed(builtBuffer.drawState().indexCount(), 1, 0, 0, 0);
@@ -864,7 +864,7 @@ public final class FullscreenPass {
                             .createRenderPass(() -> "daamky flame composite", gpuTextureView, Optional.empty())) {
                         renderPass.setPipeline(RenderSystem.getCompiledPipeline(renderPipeline));
                         renderPass.setUniform("Sampler0", gpuTextureView2, gpuSampler);
-                        renderPass.setUniform("DaamkyFlame", gpuBufferSlice);
+                        renderPass.setUniform("SadnesFlame", gpuBufferSlice);
                         renderPass.setVertexBuffer(0, gpuBuffer.slice());
                         renderPass.setIndexBuffer(gpuBuffer2, shapeIndexBuffer.type());
                         renderPass.drawIndexed(builtBuffer.drawState().indexCount(), 1, 0, 0, 0);
@@ -904,7 +904,7 @@ public final class FullscreenPass {
             renderPass.setPipeline(RenderSystem.getCompiledPipeline(renderPipeline));
             renderPass.setUniform("Sampler0", gpuTextureView, gpuSampler);
             if (gpuBufferSlice != null) {
-                renderPass.setUniform("DaamkyBlurRect", gpuBufferSlice);
+                renderPass.setUniform("SadnesBlurRect", gpuBufferSlice);
             }
 
             renderPass.setVertexBuffer(0, gpuBuffer.slice());

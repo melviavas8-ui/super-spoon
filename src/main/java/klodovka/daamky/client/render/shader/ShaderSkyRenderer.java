@@ -173,7 +173,7 @@ public final class ShaderSkyRenderer {
                     .createRenderPass(() -> "Daamky " + string, gpuTextureView, Optional.empty(), gpuTextureView2, OptionalDouble.empty())) {
             renderPass.setPipeline(RenderSystem.getCompiledPipeline(renderPipeline));
             RenderSystem.bindDefaultUniforms(renderPass);
-            renderPass.setUniform("DaamkySky", gpuBufferSlice);
+            renderPass.setUniform("SadnesSky", gpuBufferSlice);
             renderPass.setUniform("DynamicTransforms", gpuBufferSlice2);
             consumer.accept(renderPass);
             renderPass.setIndexBuffer(gpuBuffer, shapeIndexBuffer.type());

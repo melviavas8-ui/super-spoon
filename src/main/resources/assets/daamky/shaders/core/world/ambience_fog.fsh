@@ -92,7 +92,7 @@ layout(std140) uniform SadnesFog {
 
 layout(location = 0) out vec4 fragColor;
 
-#include <sadnes:ambience_fog.glsl>
+#include <daamky:ambience_fog.glsl>
 
 // Туман поверх кадра на полном разрешении (Sampler0 - depth кадра). Дистанционный и приземный режимы
 // считаются здесь точно. Объёмный марш идёт вдвое мельче (Sampler1): его слой растягивается с учётом

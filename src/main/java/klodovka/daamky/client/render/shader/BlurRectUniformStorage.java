@@ -12,7 +12,7 @@ public final class BlurRectUniformStorage {
 
     public static void init() {
         if (storage == null) {
-            String string = "DaamkyBlurRect";
+            String string = "SadnesBlurRect";
             storage = new DynamicGpuDataStorageMapped<>(string, 32, 128, 16);
         }
     }

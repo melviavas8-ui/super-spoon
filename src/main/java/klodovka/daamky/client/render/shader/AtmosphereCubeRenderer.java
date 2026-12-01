@@ -42,7 +42,7 @@ public final class AtmosphereCubeRenderer {
             renderPass.setPipeline(RenderSystem.getCompiledPipeline(renderPipeline));
             RenderSystem.bindDefaultUniforms(renderPass);
             renderPass.setUniform("DynamicTransforms", gpuBufferSlice2);
-            renderPass.setUniform("DaamkyAmbiencePost", gpuBufferSlice);
+            renderPass.setUniform("SadnesAmbiencePost", gpuBufferSlice);
             consumer.accept(renderPass);
             renderPass.setVertexBuffer(0, gpuBuffer.slice());
             renderPass.setIndexBuffer(gpuBuffer2, shapeIndexBuffer.type());

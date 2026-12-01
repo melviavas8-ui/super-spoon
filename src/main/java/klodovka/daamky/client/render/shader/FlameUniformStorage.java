@@ -12,7 +12,7 @@ public final class FlameUniformStorage {
 
     public static void init() {
         if (storage == null) {
-            String string = "DaamkyFlame";
+            String string = "SadnesFlame";
             storage = new DynamicGpuDataStorageMapped<>(string, 48, 128, 64);
         }
     }

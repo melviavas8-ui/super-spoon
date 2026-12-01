@@ -12,7 +12,7 @@ public final class FogUniformStorage {
 
     public static void init() {
         if (storage == null) {
-            storage = new DynamicGpuDataStorageMapped<>("DaamkyFog", 128, 128, 2);
+            storage = new DynamicGpuDataStorageMapped<>("SadnesFog", 128, 128, 2);
         }
     }
 

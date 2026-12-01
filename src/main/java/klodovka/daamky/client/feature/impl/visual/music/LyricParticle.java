@@ -136,7 +136,7 @@ public final class LyricParticle {
             int rgb = this.glowRgb(t, nowMs, glow);
             if (whiten > 0.0F) rgb = lerpRgb(rgb, 0xFFFFFF, whiten);
             float cx = startX + width * t;
-            RenderUtil.rect(ctx, cx - half, centerY - half, size, size)
+            new RenderUtil(ctx, cx - half, centerY - half, size, size)
                 .glow(withAlpha(rgb, alphaByte), 1.0F, Radius.all(half));
         }
     }

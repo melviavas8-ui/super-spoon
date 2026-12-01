@@ -12,7 +12,7 @@ public final class ScriptFxUniformStorage {
 
     public static void init() {
         if (storage == null) {
-            storage = new DynamicGpuDataStorageMapped<>("DaamkyScriptFx", 32, 128, 64);
+            storage = new DynamicGpuDataStorageMapped<>("SadnesScriptFx", 32, 128, 64);
         }
     }
 

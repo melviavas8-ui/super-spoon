@@ -93,7 +93,7 @@ layout(std140) uniform SadnesFog {
 
 layout(location = 0) out vec4 fragColor;
 
-#include <sadnes:ambience_fog.glsl>
+#include <daamky:ambience_fog.glsl>
 
 // Объёмный туман, вдвое мельче кадра: луч из камеры идёт через слой до поверхности (Sampler0 - depth кадра),
 // в каждой точке плотность слоя умножается на плывущий по ветру 3D-шум (Sampler1 - LUT шума облаков, BA),

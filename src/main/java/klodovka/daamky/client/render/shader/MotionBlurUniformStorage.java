@@ -12,7 +12,7 @@ public final class MotionBlurUniformStorage {
 
     public static void init() {
         if (storage == null) {
-            String string = "DaamkyMotionBlur";
+            String string = "SadnesMotionBlur";
             storage = new DynamicGpuDataStorageMapped<>(string, 304, 128, 16);
         }
     }

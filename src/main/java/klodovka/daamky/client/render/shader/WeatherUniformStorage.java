@@ -12,7 +12,7 @@ public final class WeatherUniformStorage {
 
     public static void init() {
         if (storage == null) {
-            storage = new DynamicGpuDataStorageMapped<>("DaamkyWeather", 144, 128, 8);
+            storage = new DynamicGpuDataStorageMapped<>("SadnesWeather", 144, 128, 8);
         }
     }
 

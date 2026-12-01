@@ -12,7 +12,7 @@ public final class SkyUniformStorage {
 
     public static void init() {
         if (storage == null) {
-            String string = "DaamkySky";
+            String string = "SadnesSky";
             storage = new DynamicGpuDataStorageMapped<>(string, 144, 128, 16);
         }
     }

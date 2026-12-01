@@ -12,7 +12,7 @@ public final class AmbiencePostUniformStorage {
 
     public static void init() {
         if (storage == null) {
-            String string = "DaamkyAmbiencePost";
+            String string = "SadnesAmbiencePost";
             storage = new DynamicGpuDataStorageMapped<>(string, 272, 128, 4);
         }
     }

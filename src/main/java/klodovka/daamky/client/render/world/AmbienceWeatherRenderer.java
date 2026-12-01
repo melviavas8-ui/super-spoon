@@ -144,7 +144,7 @@ public enum AmbienceWeatherRenderer {
                         renderPass.setUniform("Sampler0", gpuTextureView2, gpuSampler);
                         renderPass.setUniform("Sampler1", gpuTextureView, gpuSampler);
                         renderPass.setUniform("Sampler2", gpuTextureView3, gpuSampler2);
-                        renderPass.setUniform("DaamkyWeather", gpuBufferSlice2);
+                        renderPass.setUniform("SadnesWeather", gpuBufferSlice2);
                     }
                 );
             }
@@ -300,7 +300,7 @@ public enum AmbienceWeatherRenderer {
 
                     for (int i2 = 0; i2 < i; i2++) {
                         renderPass.setPipeline(RenderSystem.getCompiledPipeline(this.batchPipelines[i2]));
-                        renderPass.setUniform("DaamkyWeather", this.batchUniforms[i2]);
+                        renderPass.setUniform("SadnesWeather", this.batchUniforms[i2]);
                         renderPass.drawIndexed(this.batchCounts[i2] * 6, 1, 0, 0, 0);
                     }
                 }

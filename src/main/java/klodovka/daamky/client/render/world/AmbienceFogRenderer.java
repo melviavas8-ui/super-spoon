@@ -149,7 +149,7 @@ public enum AmbienceFogRenderer {
                         renderPass.setUniform("Sampler0", gpuTextureView2, gpuSampler);
                         renderPass.setUniform("Sampler1", gpuTextureView, gpuSampler2);
                         renderPass.setUniform("Sampler2", gpuTextureView4, gpuSampler);
-                        renderPass.setUniform("DaamkyFog", gpuBufferSlice2);
+                        renderPass.setUniform("SadnesFog", gpuBufferSlice2);
                     });
                 }
 
@@ -157,7 +157,7 @@ public enum AmbienceFogRenderer {
                     Pipelines.AMBIENCE_FOG_WORLD, framebuffer.getColorTextureView(), Optional.empty(), gpuBufferSlice, matrix4fc, "world fog", renderPass2 -> {
                         renderPass2.setUniform("Sampler0", gpuTextureView2, gpuSampler);
                         renderPass2.setUniform("Sampler1", gpuTextureView3, gpuSampler);
-                        renderPass2.setUniform("DaamkyFog", gpuBufferSlice2);
+                        renderPass2.setUniform("SadnesFog", gpuBufferSlice2);
                     }
                 );
             }

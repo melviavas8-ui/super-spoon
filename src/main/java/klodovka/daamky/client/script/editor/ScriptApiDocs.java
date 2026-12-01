@@ -968,14 +968,14 @@ public final class ScriptApiDocs {
             "esp",
             "chams",
             "chams(name, {shader, color, params, model, replaces, categories, icon, enabled})",
-            "свои чамсы: .fsh из assets красит геометрию модели. Входы как у встроенного: vertexColor (color), texCoord0, viewPos, viewNormal, localPos; Sampler0 — скин, Sampler1 — мир позади, Sampler3 — шум; UBO DaamkyScriptFx (uTime, uP0..uP3 из params). Выход premultiplied: vec4(rgb * a, a); model: true — не прятать модель",
+            "свои чамсы: .fsh из assets красит геометрию модели. Входы как у встроенного: vertexColor (color), texCoord0, viewPos, viewNormal, localPos; Sampler0 — скин, Sampler1 — мир позади, Sampler3 — шум; UBO SadnesScriptFx (uTime, uP0..uP3 из params). Выход premultiplied: vec4(rgb * a, a); model: true — не прятать модель",
             "espElement"
         );
         addMember(
             "esp",
             "glow",
             "glow(name, {shader, radius, color, params, replaces, categories, icon, enabled})",
-            "свой экранный шейдер по силуэтам сущностей: texCoord0, tint (color); Sampler0.r — размытое на radius покрытие, Sampler1 — резкий силуэт (rgb модели, a — покрытие), Sampler2 — кадр; UBO DaamkyScriptFx (uTime, uSize = radius, uP0..uP3). Выход premultiplied: vec4(rgb, 0) — свечение, vec4(rgb * a, a) — наложение",
+            "свой экранный шейдер по силуэтам сущностей: texCoord0, tint (color); Sampler0.r — размытое на radius покрытие, Sampler1 — резкий силуэт (rgb модели, a — покрытие), Sampler2 — кадр; UBO SadnesScriptFx (uTime, uSize = radius, uP0..uP3). Выход premultiplied: vec4(rgb, 0) — свечение, vec4(rgb * a, a) — наложение",
             "espElement"
         );
         addMember("esp", "nametag", "nametag", "встроенный нейм-тег: свои сегменты и фон", "espNametag");

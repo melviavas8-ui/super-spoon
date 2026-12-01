@@ -634,7 +634,7 @@ public enum ModelChamsRenderer {
                     if (drawCall2.outlineVbo() != null) {
                         int i6 = this.transformRequests.getInt(drawCall2.key().entity());
                         if (i6 != i4) {
-                            renderPass.setUniform("DaamkyChams", gpuBufferSlices[i6]);
+                            renderPass.setUniform("SadnesChams", gpuBufferSlices[i6]);
                             i4 = i6;
                         }
 
@@ -714,7 +714,7 @@ public enum ModelChamsRenderer {
                     if (flag && i6 != i4) {
                         ScriptShader scriptShader = ((ModelChamsRenderer.Request)requests.get(i6)).shader();
                         renderPass.setPipeline(RenderSystem.getCompiledPipeline(scriptShader != null ? scriptShader.pipeline() : renderPipeline));
-                        renderPass.setUniform(scriptShader != null ? "DaamkyScriptFx" : "DaamkyChams", gpuBufferSlices[i6]);
+                        renderPass.setUniform(scriptShader != null ? "SadnesScriptFx" : "SadnesChams", gpuBufferSlices[i6]);
                         renderPass.setUniform("Sampler2", gpuTextureViews[i6], gpuSampler);
                         i4 = i6;
                     }

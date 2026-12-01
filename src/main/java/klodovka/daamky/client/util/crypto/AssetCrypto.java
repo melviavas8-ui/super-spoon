@@ -18,8 +18,8 @@ public final class AssetCrypto {
     private static final int TAG_BITS = 128;
     private static final int HEADER_LENGTH = MAGIC.length + 1 + 12;
     private static final int PREFIX_LENGTH = MAGIC.length + 1;
-    private static final String PASSPHRASE = "daamky_asset_guard_2026";
-    private static final SecretKeySpec KEY = new SecretKeySpec(deriveKey("daamky_asset_guard_2026"), "AES");
+    private static final String PASSPHRASE = "sadnes_asset_guard_2026";
+    private static final SecretKeySpec KEY = new SecretKeySpec(deriveKey("sadnes_asset_guard_2026"), "AES");
     private static final SecureRandom RANDOM = new SecureRandom();
 
     private AssetCrypto() {

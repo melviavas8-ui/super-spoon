@@ -12,7 +12,7 @@ public final class ChamsUniformStorage {
 
     public static void init() {
         if (storage == null) {
-            String string = "DaamkyChams";
+            String string = "SadnesChams";
             storage = new DynamicGpuDataStorageMapped<>(string, 16, 128, 64);
         }
     }

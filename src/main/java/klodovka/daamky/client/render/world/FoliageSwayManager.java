@@ -24,14 +24,14 @@ public enum FoliageSwayManager {
     INSTANCE;
 
     private static final Logger LOGGER = LoggerFactory.getLogger(FoliageSwayManager.class);
-    public static final String UNIFORM = "DaamkyFoliage";
+    public static final String UNIFORM = "SadnesFoliage";
     private static final Identifier TERRAIN_SHADER = Identifier.withDefaultNamespace("core/terrain");
     private static final Identifier SWAY_INCLUDE = Identifier.fromNamespaceAndPath(ClientInfo.MOD_ID, "shaders/include/foliage_sway.glsl");
     private static final String SODIUM_VERTEX_SHADER = "blocks/block_layer_opaque.vsh";
     private static final String POSITION_ANCHOR = "vec3 position = _vert_position + translation;";
     private static final String MAIN_ANCHOR = "void main()";
-    private static final String WIND_UNIFORM = "u_DaamkyFoliageWind";
-    private static final String CAMERA_UNIFORM = "u_DaamkyFoliageCamera";
+    private static final String WIND_UNIFORM = "u_SadnesFoliageWind";
+    private static final String CAMERA_UNIFORM = "u_SadnesFoliageCamera";
     private static final double TIME_WRAP = 1024.0;
     private static final int CAMERA_WRAP = 4096;
     private static final int BUFFER_SIZE = 16;
@@ -73,16 +73,16 @@ public enum FoliageSwayManager {
 
     public void bindUniform(RenderPass renderPass) {
         if (this.uniformBuffer != null && !this.uniformBuffer.isClosed()) {
-            renderPass.setUniform("DaamkyFoliage", this.uniformBuffer);
+            renderPass.setUniform("SadnesFoliage", this.uniformBuffer);
         }
     }
 
     public void uploadSodiumUniforms() {
         int i = GL11.glGetInteger(35725);
-        int i2 = GL20.glGetUniformLocation(i, "u_DaamkyFoliageWind");
+        int i2 = GL20.glGetUniformLocation(i, "u_SadnesFoliageWind");
         if (i2 >= 0) {
             GL20.glUniform4f(i2, this.windX, this.windZ, this.strength, (float)this.time);
-            int i3 = GL20.glGetUniformLocation(i, "u_DaamkyFoliageCamera");
+            int i3 = GL20.glGetUniformLocation(i, "u_SadnesFoliageCamera");
             if (i3 >= 0) {
                 Vec3 vec3d = Minecraft.getInstance().gameRenderer.mainCamera().position();
                 int i4 = Mth.floor(vec3d.x);
@@ -106,11 +106,11 @@ public enum FoliageSwayManager {
             if (i >= 0 && i2 >= i && !string2.isEmpty()) {
                 int i3 = i2 + "vec3 position = _vert_position + translation;".length();
                 return string.substring(0, i)
-                    + "uniform vec4 u_DaamkyFoliageWind;\nuniform vec3 u_DaamkyFoliageCamera;\n"
+                    + "uniform vec4 u_SadnesFoliageWind;\nuniform vec3 u_SadnesFoliageCamera;\n"
                     + string2
                     + "\n"
                     + string.substring(i, i3)
-                    + "\n    position += daamky_foliageSway(position + u_DaamkyFoliageCamera, _vert_color.a, u_DaamkyFoliageWind);"
+                    + "\n    position += sadnes_foliageSway(position + u_SadnesFoliageCamera, _vert_color.a, u_SadnesFoliageWind);"
                     + string.substring(i3);
             } else {
                 LOGGER.warn("Sodium chunk shader {} has unexpected layout, foliage sway is disabled", identifier);

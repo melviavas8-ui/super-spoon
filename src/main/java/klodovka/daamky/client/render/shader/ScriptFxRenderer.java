@@ -68,7 +68,7 @@ public final class ScriptFxRenderer {
                     }
 
                     GpuBufferSlice gpuBufferSlice = ScriptFxUniformStorage.write(new ScriptFxUniforms(f2, f, f3, f4, f5, f6, 0.0F, 0.0F));
-                    MeshDrawUtil.drawWithUniform(renderPipeline, builtBuffer, "daamky script fx", "DaamkyScriptFx", gpuBufferSlice);
+                    MeshDrawUtil.drawWithUniform(renderPipeline, builtBuffer, "daamky script fx", "SadnesScriptFx", gpuBufferSlice);
                 }
             }
         }

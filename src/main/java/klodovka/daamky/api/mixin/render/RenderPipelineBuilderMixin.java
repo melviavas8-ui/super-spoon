@@ -18,7 +18,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public abstract class RenderPipelineBuilderMixin {
     @Shadow @Final private Map<ShaderType, Identifier> shaders;
     @Unique private static final BindGroupLayout DAAMKY_FOLIAGE = BindGroupLayout.builder()
-        .withUniform("DaamkyFoliage", UniformType.UNIFORM_BUFFER).build();
+        .withUniform("SadnesFoliage", UniformType.UNIFORM_BUFFER).build();
 
     @Inject(method = "build", at = @At("HEAD"))
     private void daamky$terrainWindLayout(CallbackInfoReturnable<RenderPipeline> cir) {
